@@ -1,0 +1,85 @@
+# Alacritty Configuration - Matching Waybar Style
+# Minimal black & white theme
+# Save as: ~/.config/alacritty/alacritty.toml
+
+[window]
+padding.x = 12
+padding.y = 12
+decorations = "none"
+opacity = 1.0
+dynamic_padding = false
+
+[font]
+normal.family = "JetBrains Mono"
+normal.style = "Regular"
+bold.family = "JetBrains Mono"
+bold.style = "Bold"
+italic.family = "JetBrains Mono"
+italic.style = "Italic"
+bold_italic.family = "JetBrains Mono"
+bold_italic.style = "Bold Italic"
+size = 11.0
+
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#ffffff"
+
+[colors.vi_mode_cursor]
+text = "#000000"
+cursor = "#ffffff"
+
+[colors.selection]
+text = "#000000"
+background = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#ffffff"
+green = "#ffffff"
+yellow = "#ffffff"
+blue = "#ffffff"
+magenta = "#ffffff"
+cyan = "#ffffff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#666666"
+red = "#ffffff"
+green = "#ffffff"
+yellow = "#ffffff"
+blue = "#ffffff"
+magenta = "#ffffff"
+cyan = "#ffffff"
+white = "#ffffff"
+
+[colors.dim]
+black = "#333333"
+red = "#666666"
+green = "#666666"
+yellow = "#666666"
+blue = "#666666"
+magenta = "#666666"
+cyan = "#666666"
+white = "#999999"
+
+[cursor]
+style.shape = "Block"
+style.blinking = "Off"
+unfocused_hollow = true
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[keyboard]
+bindings = [
+    { key = "V", mods = "Control|Shift", action = "Paste" },
+    { key = "C", mods = "Control|Shift", action = "Copy" },
+    { key = "Plus", mods = "Control", action = "IncreaseFontSize" },
+    { key = "Minus", mods = "Control", action = "DecreaseFontSize" },
+    { key = "Key0", mods = "Control", action = "ResetFontSize" },
+]

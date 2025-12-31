@@ -1,0 +1,89 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrains Mono", "Fira Code", "Roboto Mono", monospace;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Workspaces */
+#workspaces {
+    background-color: #000000;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #666666;
+    background-color: #000000;
+    border-bottom: 2px solid transparent;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+#workspaces button:hover {
+    color: #ffffff;
+    background-color: #1a1a1a;
+}
+
+/* Window title */
+#window {
+    padding: 0 12px;
+    color: #ffffff;
+    background-color: #000000;
+}
+
+/* Clock */
+#clock {
+    padding: 0 12px;
+    color: #ffffff;
+    background-color: #000000;
+    font-weight: bold;
+}
+
+/* Modules right */
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#battery,
+#tray {
+    padding: 0 10px;
+    color: #ffffff;
+    background-color: #000000;
+    border-left: 1px solid #333333;
+}
+
+#battery.warning {
+    color: #000000;
+    background-color: #ffffff;
+}
+
+#battery.critical {
+    color: #ffffff;
+    background-color: #000000;
+    animation: blink 1s linear infinite;
+}
+
+@keyframes blink {
+    50% {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+
+/* System tray */
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
